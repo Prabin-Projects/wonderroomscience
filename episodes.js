@@ -1,6 +1,674 @@
 // Episodes shown on the site (newest first). Each one appears from its release time.
 window.EPISODES = [
   {
+    "slug": "everest-erupted",
+    "title": "What If Mount Everest Erupted?",
+    "blurb": "Doz treks to Everest Base Camp and the summit starts to smoke. Everest isn't a volcano (there are seashells at the top), so we pretend: ash over Kathmandu, floods, a colder world, and why Everest is still growing.",
+    "image": "img/everest-erupted.jpg",
+    "youtube": "eQ6O95VjZoU",
+    "released": "2027-01-12",
+    "sources": [
+      [
+        "Survey Department, Government of Nepal: the height of Mount Everest (2020).",
+        "http://dos.gov.np/"
+      ],
+      [
+        "USGS, This Dynamic Earth: the Himalayas, two continents collide.",
+        "https://pubs.usgs.gov/gip/dynamic/himalaya.html"
+      ],
+      [
+        "Smithsonian Global Volcanism Program.",
+        "https://volcano.si.edu/"
+      ],
+      [
+        "USGS: Mount St. Helens.",
+        "https://www.usgs.gov/volcanoes/mount-st.-helens"
+      ],
+      [
+        "USGS Volcano Hazards Program: lahars.",
+        "https://www.usgs.gov/programs/VHP"
+      ],
+      [
+        "Oppenheimer, C. (2003). Climatic, environmental and human consequences of the largest known historic eruption: Tambora volcano (Indonesia) 1815. Progress in Physical Geography 27(2).",
+        "https://doi.org/10.1191/0309133303pp379ra"
+      ],
+      [
+        "Hansen, J. et al. (1992). Potential climate impact of Mount Pinatubo eruption. Geophysical Research Letters 19(2).",
+        "https://doi.org/10.1029/91GL02788"
+      ],
+      [
+        "USGS: M 7.8, Gorkha earthquake, Nepal, 25 April 2015.",
+        "https://earthquake.usgs.gov/earthquakes/eventpage/us20002926"
+      ],
+      [
+        "NASA Earth Observatory: Mount Everest.",
+        "https://earthobservatory.nasa.gov/"
+      ],
+      [
+        "West, J. B. et al. (1983). Barometric pressures at extreme altitudes on Mt. Everest. Journal of Applied Physiology 54(5).",
+        "https://doi.org/10.1152/jappl.1983.54.5.1188"
+      ],
+      [
+        "USGS Hawaiian Volcano Observatory: Mauna Kea.",
+        "https://www.usgs.gov/volcanoes/mauna-kea"
+      ],
+      [
+        "National Geographic Education: Ring of Fire.",
+        "https://education.nationalgeographic.org/resource/ring-fire/"
+      ],
+      [
+        "ICIMOD: glacial lakes and glacial lake outburst floods in Nepal.",
+        "https://www.icimod.org/"
+      ],
+      [
+        "UNDP Nepal (2016): Imja Lake lowered by 3.4 meters.",
+        "https://www.undp.org/nepal"
+      ]
+    ]
+  },
+  {
+    "slug": "ice-didnt-float",
+    "title": "What If Ice Didn't Float?",
+    "blurb": "Doz's ice cubes sink. Lakes freeze from the bottom up, fish have nowhere to hide, icebergs vanish and the poles change, but pipes stop bursting. Plus why ice really floats and Europa's hidden ocean.",
+    "image": "img/ice-didnt-float.jpg",
+    "youtube": "ZFfKUvGOsfM",
+    "released": "2027-01-09",
+    "sources": [
+      [
+        "USGS Water Science School: ice, snow and glaciers.",
+        "https://www.usgs.gov/special-topics/water-science-school"
+      ],
+      [
+        "Penn State EARTH 111: thermal expansion and density.",
+        "https://courses.ems.psu.edu/earth111/node/842"
+      ],
+      [
+        "Britannica: why does water freeze from the top down?",
+        "https://www.britannica.com/story/why-does-water-freeze-from-the-top-down"
+      ],
+      [
+        "Libbrecht, K. G. (2005). The physics of snow crystals. Reports on Progress in Physics 68.",
+        "https://doi.org/10.1088/0034-4885/68/4/R03"
+      ],
+      [
+        "NOAA GLERL: Lake Michigan temperature profile.",
+        "https://www.glerl.noaa.gov/education/LMTemperatureProfile"
+      ],
+      [
+        "Minnesota DNR: lake ice.",
+        "https://www.dnr.state.mn.us/"
+      ],
+      [
+        "NOAA GLERL: Great Lakes ice cover.",
+        "https://www.glerl.noaa.gov/data/ice/"
+      ],
+      [
+        "NOAA Ocean Exploration: RMS Titanic.",
+        "https://oceanexplorer.noaa.gov/"
+      ],
+      [
+        "NSIDC: sea ice and albedo.",
+        "https://nsidc.org/learn/parts-cryosphere/sea-ice"
+      ],
+      [
+        "NASA: Europa Clipper.",
+        "https://science.nasa.gov/mission/europa-clipper/"
+      ],
+      [
+        "American Red Cross: frozen pipes.",
+        "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm/frozen-pipes.html"
+      ],
+      [
+        "US Federal Highway Administration: pavement distress and potholes.",
+        "https://highways.dot.gov/"
+      ]
+    ]
+  },
+  {
+    "slug": "never-felt-pain",
+    "title": "What If You Never Felt Pain?",
+    "blurb": "No more stubbed toes, no spicy-food tears. Then the burns, cuts and broken bones nobody notices. Why pain is the alarm system you really want.",
+    "image": "img/never-felt-pain.jpg",
+    "youtube": "FVQ_jRJ90fk",
+    "released": "2027-01-05",
+    "sources": [
+      [
+        "Purves et al. Neuroscience (6th ed.), Sinauer/Oxford: nociceptors, first and second pain, the spinal reflex.",
+        "https://global.oup.com/"
+      ],
+      [
+        "Caterina, Julius et al. (1997). The capsaicin receptor: a heat-activated ion channel in the pain pathway. Nature 389.",
+        "https://doi.org/10.1038/39807"
+      ],
+      [
+        "The Nobel Prize in Physiology or Medicine 2021: David Julius and Ardem Patapoutian.",
+        "https://www.nobelprize.org/prizes/medicine/2021/summary/"
+      ],
+      [
+        "NIH GARD: congenital insensitivity to pain.",
+        "https://rarediseases.info.nih.gov/"
+      ],
+      [
+        "Cox et al. (2006). An SCN9A channelopathy causes congenital inability to experience pain. Nature 444.",
+        "https://doi.org/10.1038/nature05413"
+      ],
+      [
+        "Brand, P. & Yancey, P. (1993). Pain: The Gift Nobody Wants. HarperCollins.",
+        "https://www.harpercollins.com/"
+      ],
+      [
+        "Johns Hopkins Medicine: awake brain surgery (awake craniotomy).",
+        "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/awake-brain-surgery"
+      ],
+      [
+        "Habib et al. (2019). Microdeletion in a FAAH pseudogene identified in a patient with high anandamide concentrations and pain insensitivity. British Journal of Anaesthesia 123(2).",
+        "https://doi.org/10.1016/j.bja.2019.02.019"
+      ],
+      [
+        "Melzack, R. & Wall, P. D. (1965). Pain mechanisms: a new theory. Science 150.",
+        "https://doi.org/10.1126/science.150.3699.971"
+      ],
+      [
+        "American Migraine Foundation: ice cream headaches.",
+        "https://americanmigrainefoundation.org/"
+      ],
+      [
+        "Cleveland Clinic: funny bone.",
+        "https://my.clevelandclinic.org/"
+      ],
+      [
+        "Dunbar, R. I. M. et al. (2012). Social laughter is correlated with an elevated pain threshold. Proc. R. Soc. B 279.",
+        "https://doi.org/10.1098/rspb.2011.1373"
+      ],
+      [
+        "National Hansen's Disease Museum, Carville, Louisiana.",
+        "https://www.hrsa.gov/hansens-disease/museum"
+      ]
+    ]
+  },
+  {
+    "slug": "rained-for-a-year",
+    "title": "What If It Rained for a Whole Year?",
+    "blurb": "Day 1 is fun; by day 100 Doz is rowing down his street. Burger-shaped raindrops, the wettest places on Earth, floods, mold, blooming deserts and the smell of rain.",
+    "image": "img/rained-for-a-year.jpg",
+    "youtube": "y4zkV3dWNW0",
+    "released": "2027-01-02",
+    "sources": [
+      [
+        "USGS Water Science School: the shape of a raindrop.",
+        "https://www.usgs.gov/special-topics/water-science-school/science/raindrops-are-not-tear-shaped"
+      ],
+      [
+        "Gunn, R. & Kinzer, G. D. (1949). The terminal velocity of fall for water droplets in stagnant air. Journal of Meteorology 6.",
+        "https://doi.org/10.1175/1520-0469(1949)006%3C0243:TTVOFF%3E2.0.CO;2"
+      ],
+      [
+        "Trenberth et al. (2007). Estimates of the global water budget and its annual cycle. Journal of Hydrometeorology 8.",
+        "https://doi.org/10.1175/JHM600.1"
+      ],
+      [
+        "Guinness World Records: greatest rainfall in 12 months (Cherrapunji) and highest average annual rainfall (Mawsynram).",
+        "https://www.guinnessworldrecords.com/"
+      ],
+      [
+        "WHO (2009). Guidelines for indoor air quality: dampness and mould.",
+        "https://www.who.int/publications/i/item/9789289041683"
+      ],
+      [
+        "NIH Office of Dietary Supplements: vitamin D fact sheet.",
+        "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/"
+      ],
+      [
+        "NASA Earth Observatory: the Atacama Desert blooms.",
+        "https://earthobservatory.nasa.gov/"
+      ],
+      [
+        "Bear, I. J. & Thomas, R. G. (1964). Nature of argillaceous odour. Nature 201.",
+        "https://doi.org/10.1038/201993a0"
+      ],
+      [
+        "Giambelluca, T. W. et al. (2013). Online Rainfall Atlas of Hawaiʻi. BAMS 94.",
+        "https://doi.org/10.1175/BAMS-D-11-00228.1"
+      ],
+      [
+        "USGS Water Science School: how much does a cloud weigh?",
+        "https://www.usgs.gov/special-topics/water-science-school"
+      ],
+      [
+        "NOAA NCEI: US climate extremes (record rainfall).",
+        "https://www.ncei.noaa.gov/"
+      ],
+      [
+        "NOAA National Hurricane Center: Hurricane Harvey report (2018).",
+        "https://www.nhc.noaa.gov/data/tcr/AL092017_Harvey.pdf"
+      ],
+      [
+        "Metropolitan Water Reclamation District of Greater Chicago: Tunnel and Reservoir Plan.",
+        "https://mwrd.org/tunnel-and-reservoir-plan-tarp"
+      ],
+      [
+        "National Park Service: Death Valley wildflowers.",
+        "https://www.nps.gov/deva/learn/nature/wildflowers.htm"
+      ],
+      [
+        "NOAA SciJinks: how is a rainbow formed?",
+        "https://scijinks.gov/rainbow/"
+      ]
+    ]
+  },
+  {
+    "slug": "insects-vanished",
+    "title": "What If All Insects Vanished?",
+    "blurb": "No more mosquito bites. Then the world goes quiet, the fruit and chocolate disappear, the birds go hungry and the dung piles up.",
+    "image": "img/insects-vanished.jpg",
+    "youtube": "DDEmmUporNE",
+    "released": "2026-12-29",
+    "sources": [
+      [
+        "Smithsonian Institution: Numbers of Insects (species and individuals), BugInfo.",
+        "https://www.si.edu/spotlight/buginfo/bugnos"
+      ],
+      [
+        "Stork, N. E. (2018). How many species of insects and other terrestrial arthropods are there on Earth? Annual Review of Entomology 63.",
+        "https://doi.org/10.1146/annurev-ento-020117-043348"
+      ],
+      [
+        "WHO: World Malaria Report 2023.",
+        "https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2023"
+      ],
+      [
+        "Klein et al. (2007). Importance of pollinators in changing landscapes for world crops. Proc. R. Soc. B 274.",
+        "https://doi.org/10.1098/rspb.2006.3721"
+      ],
+      [
+        "Young, A. M. (1982). Effects of shade cover and availability of midge breeding sites on pollinating midge populations and fruit set in two cacao farms. Biotropica.",
+        "https://doi.org/10.2307/2388082"
+      ],
+      [
+        "Partap, U. & Ya, T. (2012). The human pollinators of fruit crops in Maoxian County, Sichuan, China. Mountain Research and Development 32(2).",
+        "https://doi.org/10.1659/MRD-JOURNAL-D-11-00108.1"
+      ],
+      [
+        "Tallamy, D. (2007). Bringing Nature Home. Timber Press; Cornell Lab of Ornithology.",
+        "https://www.allaboutbirds.org/"
+      ],
+      [
+        "CSIRO: the Australian Dung Beetle Project.",
+        "https://www.csiro.au/"
+      ],
+      [
+        "US FDA (2009): listing of color additives, cochineal extract and carmine declaration.",
+        "https://www.fda.gov/"
+      ],
+      [
+        "Hallmann et al. (2017). More than 75 percent decline over 27 years in total flying insect biomass in protected areas. PLoS ONE 12(10).",
+        "https://doi.org/10.1371/journal.pone.0185809"
+      ],
+      [
+        "Xerces Society: pollinator conservation.",
+        "https://xerces.org/pollinator-conservation"
+      ],
+      [
+        "Dolbear, A. E. (1897). The cricket as a thermometer. The American Naturalist 31.",
+        "https://doi.org/10.1086/276739"
+      ],
+      [
+        "National Park Service: synchronous fireflies, Great Smoky Mountains.",
+        "https://www.nps.gov/grsm/learn/nature/fireflies.htm"
+      ],
+      [
+        "Almond Board of California: bees and almonds.",
+        "https://www.almonds.com/"
+      ],
+      [
+        "US Fish & Wildlife Service: monarch butterfly.",
+        "https://www.fws.gov/species/monarch-danaus-plexippus"
+      ],
+      [
+        "van Huis, A. et al. (2013). Edible insects: future prospects for food and feed security. FAO.",
+        "https://www.fao.org/4/i3253e/i3253e.pdf"
+      ],
+      [
+        "Edwards, C. B. et al. (2025). Rapid butterfly declines across the United States during the 21st century. Science 387.",
+        "https://doi.org/10.1126/science.adp4671"
+      ]
+    ]
+  },
+  {
+    "slug": "stopped-drinking-water",
+    "title": "What If You Stopped Drinking Water?",
+    "blurb": "Hour by hour without water: thirst, headaches, dark pee, clever kidneys, camels that store fat, a rat that never drinks, and why it gets dangerous fast.",
+    "image": "img/stopped-drinking-water.jpg",
+    "youtube": "-to1FZYs9rM",
+    "released": "2026-12-26",
+    "sources": [
+      [
+        "USGS Water Science School: The Water in You: Water and the Human Body.",
+        "https://www.usgs.gov/special-topics/water-science-school/science/water-you-water-and-human-body"
+      ],
+      [
+        "Jéquier, E. & Constant, F. (2010). Water as an essential nutrient: the physiological basis of hydration. European Journal of Clinical Nutrition 64.",
+        "https://doi.org/10.1038/ejcn.2009.111"
+      ],
+      [
+        "Popkin, D'Anci & Rosenberg (2010). Water, hydration, and health. Nutrition Reviews 68(8).",
+        "https://doi.org/10.1111/j.1753-4887.2010.00304.x"
+      ],
+      [
+        "Armstrong et al. (2012). Mild dehydration affects mood in healthy young women. Journal of Nutrition 142(2).",
+        "https://doi.org/10.3945/jn.111.142000"
+      ],
+      [
+        "NIDDK (NIH): Your Kidneys & How They Work.",
+        "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work"
+      ],
+      [
+        "MedlinePlus: ADH (antidiuretic hormone) test.",
+        "https://medlineplus.gov/lab-tests/adh-antidiuretic-hormone-test/"
+      ],
+      [
+        "NHS: Dehydration.",
+        "https://www.nhs.uk/conditions/dehydration/"
+      ],
+      [
+        "USDA FoodData Central: watermelon, raw.",
+        "https://fdc.nal.usda.gov/"
+      ],
+      [
+        "Schmidt-Nielsen, B. & Schmidt-Nielsen, K. (1951). A complete account of the water metabolism in kangaroo rats. Physiological Reviews 31.",
+        "https://doi.org/10.1152/physrev.1951.31.4.307"
+      ],
+      [
+        "Smithsonian's National Zoo: dromedary camel.",
+        "https://nationalzoo.si.edu/animals/dromedary-camel"
+      ],
+      [
+        "Sawka et al. (2007). ACSM position stand: exercise and fluid replacement. Medicine & Science in Sports & Exercise 39(2).",
+        "https://doi.org/10.1249/mss.0b013e31802ca597"
+      ],
+      [
+        "Kempton et al. (2011). Dehydration affects brain structure and function in healthy adolescents. Human Brain Mapping 32(1).",
+        "https://doi.org/10.1002/hbm.20999"
+      ],
+      [
+        "NHS: Water, drinks and your health.",
+        "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/"
+      ],
+      [
+        "NASA (2023): NASA achieves water recovery milestone on the International Space Station.",
+        "https://www.nasa.gov/missions/station/iss-research/nasa-achieves-water-recovery-milestone-on-international-space-station/"
+      ],
+      [
+        "Mayo Clinic: Hyponatremia.",
+        "https://www.mayoclinic.org/diseases-conditions/hyponatremia/symptoms-causes/syc-20373711"
+      ]
+    ]
+  },
+  {
+    "slug": "shrank-to-ant-size",
+    "title": "What If You Shrank to the Size of an Ant?",
+    "blurb": "A quarter of an inch tall in a Texas backyard: super strong, falling like a leaf, trapped in a raindrop, always cold, and surrounded by 20 quadrillion ants.",
+    "image": "img/shrank-to-ant-size.jpg",
+    "youtube": "z_Fys3J6aXs",
+    "released": "2026-12-22",
+    "sources": [
+      [
+        "Galileo Galilei (1638). Dialogues Concerning Two New Sciences (the square-cube law).",
+        "https://www.gutenberg.org/ebooks/subject/2134"
+      ],
+      [
+        "Segre, P. S. & Taylor, E. D. (2019). Large ants do not carry their fair share. Journal of Experimental Biology 222.",
+        "https://doi.org/10.1242/jeb.199240"
+      ],
+      [
+        "Nguyen, V. & Lilly, B. (2014). Structure, mechanical properties of the ant neck joint. Journal of Biomechanics 47.",
+        "https://doi.org/10.1016/j.jbiomech.2013.10.053"
+      ],
+      [
+        "Yanoviak, S. P. et al. (2005). Directed aerial descent in canopy ants. Nature 433.",
+        "https://doi.org/10.1038/nature03254"
+      ],
+      [
+        "Hu, D. L., Chan, B. & Bush, J. W. M. (2003). The hydrodynamics of water strider locomotion. Nature 424.",
+        "https://doi.org/10.1038/nature01793"
+      ],
+      [
+        "Smithsonian's National Zoo: ruby-throated hummingbird.",
+        "https://nationalzoo.si.edu/animals/ruby-throated-hummingbird"
+      ],
+      [
+        "Harrison, J. F. et al. (2010). Atmospheric oxygen level and the evolution of insect body size. Proc. R. Soc. B 277.",
+        "https://doi.org/10.1098/rspb.2010.0001"
+      ],
+      [
+        "Schultheiss, P., Nooten, S. S. et al. (2022). The abundance, biomass, and distribution of ants on Earth. PNAS 119(40).",
+        "https://doi.org/10.1073/pnas.2201550119"
+      ],
+      [
+        "Mlot, N. J., Tovey, C. A. & Hu, D. L. (2011). Fire ants self-assemble into waterproof rafts to survive floods. PNAS 108(19).",
+        "https://doi.org/10.1073/pnas.1016658108"
+      ],
+      [
+        "Texas A&M AgriLife Extension: flooding and fire ants.",
+        "https://schoolipm.tamu.edu/2015/06/01/flooding-and-fire-ants"
+      ],
+      [
+        "Tsutsui, N. D. et al. (2000). Reduced genetic variation and the success of an invasive species. PNAS 97(11).",
+        "https://doi.org/10.1073/pnas.100110397"
+      ]
+    ]
+  },
+  {
+    "slug": "never-slept",
+    "title": "What If You Never Slept Again?",
+    "blurb": "Hour by hour, from 17 hours awake (as impaired as being drunk) to microsleeps, hallucinations, and the teenager who stayed awake for 11 days.",
+    "image": "img/never-slept.jpg",
+    "youtube": "WWkbsURmFPc",
+    "released": "2026-12-19",
+    "sources": [
+      [
+        "Dawson & Reid (1997). Fatigue, alcohol and performance impairment. Nature 388, 235.",
+        "https://doi.org/10.1038/40775"
+      ],
+      [
+        "Spiegel et al. (2004). Sleep curtailment in healthy young men is associated with decreased leptin levels, elevated ghrelin levels, and increased hunger and appetite. Annals of Internal Medicine 141(11).",
+        "https://doi.org/10.7326/0003-4819-141-11-200412070-00008"
+      ],
+      [
+        "Yoo, Gujar, Hu, Jolesz & Walker (2007). The human emotional brain without sleep. Current Biology 17(20).",
+        "https://doi.org/10.1016/j.cub.2007.08.007"
+      ],
+      [
+        "Waters et al. (2018). Severe sleep deprivation causes hallucinations and a gradual progression toward psychosis with increasing time awake. Frontiers in Psychiatry 9.",
+        "https://doi.org/10.3389/fpsyt.2018.00303"
+      ],
+      [
+        "Gulevich, Dement & Johnson (1966). Psychiatric and EEG observations on a case of prolonged (264 hours) wakefulness. Archives of General Psychiatry 15(1).",
+        "https://doi.org/10.1001/archpsyc.1966.01730130029005"
+      ],
+      [
+        "Xie et al. (2013). Sleep drives metabolite clearance from the adult brain. Science 342(6156).",
+        "https://doi.org/10.1126/science.1241224"
+      ],
+      [
+        "Prather et al. (2015). Behaviorally assessed sleep and susceptibility to the common cold. Sleep 38(9).",
+        "https://doi.org/10.5665/sleep.4968"
+      ],
+      [
+        "Van Dongen et al. (2003). The cumulative cost of additional wakefulness. Sleep 26(2).",
+        "https://doi.org/10.1093/sleep/26.2.117"
+      ],
+      [
+        "AAA Foundation for Traffic Safety: drowsy driving research.",
+        "https://aaafoundation.org/"
+      ],
+      [
+        "National Sleep Foundation: how much sleep do we really need?",
+        "https://www.thensf.org/how-many-hours-of-sleep-do-you-really-need/"
+      ],
+      [
+        "NIH NINDS: Brain Basics: Understanding Sleep.",
+        "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep"
+      ],
+      [
+        "Siegel, J. M. (2005). Clues to the functions of mammalian sleep. Nature 437.",
+        "https://doi.org/10.1038/nature04285"
+      ],
+      [
+        "American Academy of Pediatrics (2014). School start times for adolescents. Pediatrics 134(3).",
+        "https://doi.org/10.1542/peds.2014-1697"
+      ],
+      [
+        "California SB 328 (2019): school start times.",
+        "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200SB328"
+      ],
+      [
+        "Rosekind, M. R. et al. (1994). Crew factors in flight operations IX: effects of planned cockpit rest. NASA TM-108839.",
+        "https://ntrs.nasa.gov/citations/19950006379"
+      ]
+    ]
+  },
+  {
+    "slug": "internet-shut-down",
+    "title": "What If the Internet Shut Down Forever?",
+    "blurb": "Where the internet really lives (the ocean floor), how it started (a crash after two letters), what would break, what would still work, and the solar storm that worries scientists.",
+    "image": "img/internet-shut-down.jpg",
+    "youtube": "FaZ6N2CWB9k",
+    "released": "2026-12-16",
+    "sources": [
+      [
+        "TeleGeography: Submarine Cable Map and FAQ.",
+        "https://www.submarinecablemap.com/"
+      ],
+      [
+        "UCLA Samueli School of Engineering: the first message on the internet (29 Oct 1969).",
+        "https://samueli.ucla.edu/internet50/"
+      ],
+      [
+        "ITU (2024). Facts and Figures 2024: internet use.",
+        "https://www.itu.int/itu-d/reports/statistics/facts-figures-2024/"
+      ],
+      [
+        "Meta Engineering (Oct 2021). More details about the October 4 outage.",
+        "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
+      ],
+      [
+        "GPS.gov: how GPS works.",
+        "https://www.gps.gov/systems/gps/"
+      ],
+      [
+        "ARRL: amateur radio emergency service.",
+        "https://www.arrl.org/ares"
+      ],
+      [
+        "Cliver & Svalgaard (2004). The 1859 solar-terrestrial disturbance and the current limits of extreme space weather activity. Solar Physics 224.",
+        "https://doi.org/10.1007/s11207-005-4980-z"
+      ],
+      [
+        "National Research Council (2008). Severe Space Weather Events: Understanding Societal and Economic Impacts.",
+        "https://doi.org/10.17226/12507"
+      ],
+      [
+        "Abdu Jyothi, S. (2021). Solar superstorms: planning for an internet apocalypse. ACM SIGCOMM 2021.",
+        "https://doi.org/10.1145/3452296.3472916"
+      ],
+      [
+        "Shehabi, A. et al. (2024). 2024 United States Data Center Energy Usage Report. LBNL.",
+        "https://eta.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report"
+      ],
+      [
+        "Federal Reserve (2024). Findings from the Diary of Consumer Payment Choice.",
+        "https://www.frbservices.org/"
+      ],
+      [
+        "Internet Hall of Fame: Ray Tomlinson.",
+        "https://www.internethalloffame.org/"
+      ],
+      [
+        "Smithsonian National Museum of American History: Cher Ami.",
+        "https://americanhistory.si.edu/"
+      ],
+      [
+        "Baran, P. (1964). On Distributed Communications. RAND.",
+        "https://www.rand.org/pubs/research_memoranda/RM3420.html"
+      ]
+    ]
+  },
+  {
+    "slug": "earth-stopped-spinning",
+    "title": "What If Earth Stopped Spinning?",
+    "blurb": "A sudden stop would be the worst day in history. A slow one would rebuild the planet: oceans flee to the poles, a day lasts a year, and hurricanes stop spinning.",
+    "image": "img/earth-stopped-spinning.jpg",
+    "youtube": "fRCkhzJlfoo",
+    "released": "2026-12-12",
+    "sources": [
+      [
+        "NASA Earth Fact Sheet (NSSDCA): equatorial circumference, sidereal day, radii, orbital speed (~29.8 km/s).",
+        "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+      ],
+      [
+        "Sten Odenwald, NASA: \"What would happen if the Earth stopped rotating?\" (Ask the Space Scientist).",
+        "https://image.gsfc.nasa.gov/poetry/ask/a10840.html"
+      ],
+      [
+        "IERS Conventions (2010): Earth's equatorial and polar radii (the ~21 km equatorial bulge).",
+        "https://www.iers.org/IERS/EN/Publications/TechnicalNotes/tn36.html"
+      ],
+      [
+        "Fraczek, W. (2008). Why bother to model the ocean flow if Earth stopped spinning? Esri ArcUser.",
+        "https://www.esri.com/news/arcuser/0610/nospin.html"
+      ],
+      [
+        "NOAA National Geodetic Survey: gravity and the shape of the Earth (effective gravity at the equator vs. the poles).",
+        "https://geodesy.noaa.gov/"
+      ],
+      [
+        "NOAA National Ocean Service: What is the Coriolis effect?",
+        "https://oceanservice.noaa.gov/facts/coriolis.html"
+      ],
+      [
+        "Christensen & Aubert (2006). Scaling properties of convection-driven dynamos in rotating spherical shells and application to planetary magnetic fields. Geophysical Journal International 166(1).",
+        "https://doi.org/10.1111/j.1365-246X.2006.03009.x"
+      ],
+      [
+        "NASA Venus Fact Sheet (NSSDCA): rotation period (~243 days, retrograde) and orbital period (~224.7 days).",
+        "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+      ],
+      [
+        "Encyclopaedia Britannica: Foucault pendulum (Paris, 1851).",
+        "https://www.britannica.com/science/Foucault-pendulum"
+      ],
+      [
+        "Stephenson, Morrison & Hohenkerk (2016). Measurement of the Earth's rotation: 720 BC to AD 2015. Proceedings of the Royal Society A 472.",
+        "https://doi.org/10.1098/rspa.2016.0404"
+      ],
+      [
+        "NASA: the Sun becomes a red giant in about 5 billion years.",
+        "https://science.nasa.gov/sun/facts/"
+      ],
+      [
+        "New York City (40.7° N): 1,040 mph × cos 40.7° ≈ 790 mph (our calculation from source 1).",
+        "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+      ],
+      [
+        "de Winter, N. J. et al. (2020). Subdaily-scale chemical variability in a Torreites sanchezi rudist shell. Paleoceanography and Paleoclimatology 35.",
+        "https://doi.org/10.1029/2019PA003723"
+      ],
+      [
+        "Dickey, J. O. et al. (1994). Lunar Laser Ranging: a continuing legacy of the Apollo program. Science 265.",
+        "https://doi.org/10.1126/science.265.5171.482"
+      ],
+      [
+        "NIST: leap seconds.",
+        "https://www.nist.gov/pml/time-and-frequency-division"
+      ],
+      [
+        "Griffith Observatory: the Foucault pendulum.",
+        "https://griffithobservatory.org/"
+      ]
+    ]
+  },
+  {
     "slug": "sun-turned-off",
     "title": "What If the Sun Turned Off for a Week?",
     "blurb": "Doz flips a (cartoon) Sun switch. Nothing happens for 8 minutes 20 seconds. Then, day by day: dark planets, a freezing Earth, hungry plants, a steaming ocean, and life that never needed the Sun.",
