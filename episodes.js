@@ -1,4 +1,4 @@
-// Episodes shown on the site (newest first). Each one appears from its release time.
+// Episodes shown on the site (newest first). Each one appears from its release time (see schedule.js).
 window.EPISODES = [
   {
     "slug": "everest-erupted",
@@ -10,7 +10,7 @@ window.EPISODES = [
     "sources": [
       [
         "Survey Department, Government of Nepal: the height of Mount Everest (2020).",
-        "http://dos.gov.np/"
+        "https://www.dos.gov.np/"
       ],
       [
         "USGS, This Dynamic Earth: the Himalayas, two continents collide.",
@@ -196,7 +196,7 @@ window.EPISODES = [
     "sources": [
       [
         "USGS Water Science School: the shape of a raindrop.",
-        "https://www.usgs.gov/special-topics/water-science-school/science/raindrops-are-not-tear-shaped"
+        "https://www.usgs.gov/water-science-school/science/are-raindrops-shaped-teardrops"
       ],
       [
         "Gunn, R. & Kinzer, G. D. (1949). The terminal velocity of fall for water droplets in stagnant air. Journal of Meteorology 6.",
@@ -251,8 +251,8 @@ window.EPISODES = [
         "https://www.nps.gov/deva/learn/nature/wildflowers.htm"
       ],
       [
-        "NOAA SciJinks: how is a rainbow formed?",
-        "https://scijinks.gov/rainbow/"
+        "NOAA NESDIS: what causes a rainbow?",
+        "https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-causes-rainbow"
       ]
     ]
   },
@@ -281,8 +281,8 @@ window.EPISODES = [
         "https://doi.org/10.1098/rspb.2006.3721"
       ],
       [
-        "Young, A. M. (1982). Effects of shade cover and availability of midge breeding sites on pollinating midge populations and fruit set in two cacao farms. Biotropica.",
-        "https://doi.org/10.2307/2388082"
+        "Young, A. M. (1982). Effects of shade cover and availability of midge breeding sites on pollinating midge populations and fruit set in two cocoa farms. Journal of Applied Ecology 19(1).",
+        "https://doi.org/10.2307/2402990"
       ],
       [
         "Partap, U. & Ya, T. (2012). The human pollinators of fruit crops in Maoxian County, Sichuan, China. Mountain Research and Development 32(2).",
@@ -363,8 +363,8 @@ window.EPISODES = [
         "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work"
       ],
       [
-        "MedlinePlus: ADH (antidiuretic hormone) test.",
-        "https://medlineplus.gov/lab-tests/adh-antidiuretic-hormone-test/"
+        "MedlinePlus: antidiuretic hormone (ADH) blood test.",
+        "https://medlineplus.gov/ency/article/003702.htm"
       ],
       [
         "NHS: Dehydration.",
@@ -375,12 +375,12 @@ window.EPISODES = [
         "https://fdc.nal.usda.gov/"
       ],
       [
-        "Schmidt-Nielsen, B. & Schmidt-Nielsen, K. (1951). A complete account of the water metabolism in kangaroo rats. Physiological Reviews 31.",
-        "https://doi.org/10.1152/physrev.1951.31.4.307"
+        "Schmidt-Nielsen, B. & Schmidt-Nielsen, K. (1952). Water metabolism of desert mammals. Physiological Reviews 32(2).",
+        "https://doi.org/10.1152/physrev.1952.32.2.135"
       ],
       [
-        "Smithsonian's National Zoo: dromedary camel.",
-        "https://nationalzoo.si.edu/animals/dromedary-camel"
+        "San Diego Zoo Wildlife Alliance: camel.",
+        "https://animals.sandiegozoo.org/animals/camel"
       ],
       [
         "Sawka et al. (2007). ACSM position stand: exercise and fluid replacement. Medicine & Science in Sports & Exercise 39(2).",
@@ -414,14 +414,18 @@ window.EPISODES = [
     "sources": [
       [
         "Galileo Galilei (1638). Dialogues Concerning Two New Sciences (the square-cube law).",
-        "https://www.gutenberg.org/ebooks/subject/2134"
+        "https://archive.org/details/dialoguesconcern00gali_0"
       ],
       [
-        "Segre, P. S. & Taylor, E. D. (2019). Large ants do not carry their fair share. Journal of Experimental Biology 222.",
+        "Schmidt-Nielsen, K. (1984). Scaling: Why Is Animal Size So Important? Cambridge University Press.",
+        "https://doi.org/10.1017/CBO9781139167826"
+      ],
+      [
+        "Segre, P. S. & Taylor, E. D. (2019). Large ants don't carry their fair share: maximal load-carrying performance of leaf-cutter ants (Atta cephalotes). Journal of Experimental Biology 222.",
         "https://doi.org/10.1242/jeb.199240"
       ],
       [
-        "Nguyen, V. & Lilly, B. (2014). Structure, mechanical properties of the ant neck joint. Journal of Biomechanics 47.",
+        "Nguyen, V. & Lilly, B. (2014). The exoskeletal structure and tensile loading behavior of an ant neck joint. Journal of Biomechanics 47.",
         "https://doi.org/10.1016/j.jbiomech.2013.10.053"
       ],
       [
@@ -439,6 +443,10 @@ window.EPISODES = [
       [
         "Harrison, J. F. et al. (2010). Atmospheric oxygen level and the evolution of insect body size. Proc. R. Soc. B 277.",
         "https://doi.org/10.1098/rspb.2010.0001"
+      ],
+      [
+        "Clapham, M. E. & Karr, J. A. (2012). Environmental and biotic controls on the evolutionary history of insect body size. PNAS 109(27).",
+        "https://doi.org/10.1073/pnas.1204026109"
       ],
       [
         "Schultheiss, P., Nooten, S. S. et al. (2022). The abundance, biomass, and distribution of ants on Earth. PNAS 119(40).",
@@ -484,7 +492,7 @@ window.EPISODES = [
       ],
       [
         "Gulevich, Dement & Johnson (1966). Psychiatric and EEG observations on a case of prolonged (264 hours) wakefulness. Archives of General Psychiatry 15(1).",
-        "https://doi.org/10.1001/archpsyc.1966.01730130029005"
+        "https://doi.org/10.1001/archpsyc.1966.01730130031005"
       ],
       [
         "Xie et al. (2013). Sleep drives metabolite clearance from the adult brain. Science 342(6156).",
@@ -534,7 +542,8 @@ window.EPISODES = [
     "blurb": "Where the internet really lives (the ocean floor), how it started (a crash after two letters), what would break, what would still work, and the solar storm that worries scientists.",
     "image": "img/internet-shut-down.jpg",
     "youtube": "FaZ6N2CWB9k",
-    "released": "2026-12-16",
+    "released": "2026-12-17",
+    "time": "06:42",
     "sources": [
       [
         "TeleGeography: Submarine Cable Map and FAQ.",
@@ -553,8 +562,8 @@ window.EPISODES = [
         "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
       ],
       [
-        "GPS.gov: how GPS works.",
-        "https://www.gps.gov/systems/gps/"
+        "US Federal Aviation Administration: how GPS works.",
+        "https://www.faa.gov/about/office_org/headquarters_offices/ato/service_units/techops/navservices/gnss/gps/howitworks"
       ],
       [
         "ARRL: amateur radio emergency service.",
@@ -608,11 +617,11 @@ window.EPISODES = [
       ],
       [
         "Sten Odenwald, NASA: \"What would happen if the Earth stopped rotating?\" (Ask the Space Scientist).",
-        "https://image.gsfc.nasa.gov/poetry/ask/a10840.html"
+        "https://web.archive.org/web/20230314234014/https://image.gsfc.nasa.gov/poetry/ask/a10840.html"
       ],
       [
         "IERS Conventions (2010): Earth's equatorial and polar radii (the ~21 km equatorial bulge).",
-        "https://www.iers.org/IERS/EN/Publications/TechnicalNotes/tn36.html"
+        "https://web.archive.org/web/20260713024842/https://www.iers.org/IERS/EN/Publications/TechnicalNotes/tn36.html"
       ],
       [
         "Fraczek, W. (2008). Why bother to model the ocean flow if Earth stopped spinning? Esri ArcUser.",
@@ -623,8 +632,8 @@ window.EPISODES = [
         "https://geodesy.noaa.gov/"
       ],
       [
-        "NOAA National Ocean Service: What is the Coriolis effect?",
-        "https://oceanservice.noaa.gov/facts/coriolis.html"
+        "NOAA National Ocean Service: the Coriolis effect.",
+        "https://oceanservice.noaa.gov/education/tutorial_currents/04currents1.html"
       ],
       [
         "Christensen & Aubert (2006). Scaling properties of convection-driven dynamos in rotating spherical shells and application to planetary magnetic fields. Geophysical Journal International 166(1).",
@@ -713,8 +722,8 @@ window.EPISODES = [
         "https://www.eia.gov/energyexplained/"
       ],
       [
-        "NOAA Ocean Exploration: what is a hydrothermal vent?",
-        "https://oceanexplorer.noaa.gov/facts/hydrothermal-vent.html"
+        "NOAA National Ocean Service: what is a hydrothermal vent?",
+        "https://oceanservice.noaa.gov/facts/vents.html"
       ],
       [
         "KamLAND Collaboration (2011). Partial radiogenic heat model for Earth revealed by geoneutrino measurements. Nature Geoscience 4.",
@@ -789,8 +798,8 @@ window.EPISODES = [
     "released": "2026-12-01",
     "sources": [
       [
-        "NASA Glenn Research Center: gravitational acceleration.",
-        "https://www.grc.nasa.gov/www/k-12/airplane/termv.html"
+        "NASA Glenn Research Center: motion of a free falling object.",
+        "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/motion-of-free-falling-object/"
       ],
       [
         "NASA NSSDC: the Apollo 15 hammer-feather drop.",
@@ -805,8 +814,8 @@ window.EPISODES = [
         "https://www.noaa.gov/jetstream/atmosphere/air-pressure"
       ],
       [
-        "New York State Parks: Niagara Falls State Park.",
-        "https://parks.ny.gov/parks/niagarafalls/"
+        "Niagara Falls State Park (New York): amazing Niagara facts.",
+        "https://www.niagarafallsstatepark.com/park-information/amazing-niagara-facts/"
       ],
       [
         "NASA Human Research Program: fluid shifts.",
@@ -971,4 +980,3 @@ window.EPISODES = [
     ]
   }
 ];
-window.isLive = (e) => !!(e.youtube && e.released) && Date.now() >= Date.parse(e.released + 'T20:00:00Z');

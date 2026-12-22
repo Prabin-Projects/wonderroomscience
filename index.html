@@ -28,7 +28,7 @@
       <div>
         <span class="kicker">✦ ANIMATED SCIENCE</span>
         <h1>Big questions.<br><em>Tiny</em> what&#8209;ifs.</h1>
-        <p class="lede">Every week, Doz asks a ridiculous "what if?" question, and we find the real science behind it. Researched, sourced, and animated by The Wonder Room.</p>
+        <p class="lede">Doz asks ridiculous "what if?" questions, and we find the real science behind them. Researched, sourced, and animated by The Wonder Room.</p>
         <a class="btn" href="#episodes">Watch the episodes ↓</a>
         <a class="btn ghost" href="#corrections">Report a mistake</a>
       </div>
@@ -37,7 +37,8 @@
           <img id="feature-img" src="img/coming-soon.jpg" alt="">
           <span class="play">▶</span>
         </a>
-        <p class="caption"><b>LATEST EPISODE</b><span id="feature-title"></span></p>
+        <p class="caption" id="feature-caption"></p>
+        <div class="next" id="next" hidden><b>NEXT EPISODE</b> <span id="next-in"></span><small id="next-when"></small></div>
       </div>
     </div>
   </section>
@@ -97,55 +98,65 @@
 
 <footer>
   <div class="wrap">
-    <span>© <span id="year"></span> The Wonder Room · Narrated with an AI voice; written, researched and animated by us.</span>
+    <span>© <span id="year"></span> The Wonder Room · Narrated with AI voices; written, researched and animated by us.</span>
     <span>Education and entertainment, not medical advice.</span>
   </div>
 </footer>
 
 <script src="episodes.js"></script>
+<script src="schedule.js"></script>
 <script>
   const CHANNEL = 'https://www.youtube.com/@WonderRoomScience'; // the YouTube channel
-  document.getElementById('yt-link').href = CHANNEL;
-  document.getElementById('year').textContent = new Date().getFullYear();
-  // episodes that are out, newest first
-  const eps = window.EPISODES.filter(window.isLive).sort((a, b) => b.released.localeCompare(a.released));
-  const fmtDate = (d) => new Date(d + 'T20:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' });
-  // hero: the latest episode
-  if (eps.length) {
-    const latest = eps[0];
-    document.getElementById('feature-img').src = latest.image;
-    document.getElementById('feature-img').alt = latest.title;
-    document.getElementById('feature-link').href = 'https://www.youtube.com/watch?v=' + latest.youtube;
-    document.getElementById('feature-title').textContent = latest.title;
-  } else {
-    document.getElementById('feature-img').src = 'img/coming-soon.jpg';
-    document.getElementById('feature-img').alt = 'The Wonder Room';
-    document.getElementById('feature-link').href = CHANNEL;
-    document.querySelector('.feature .play').textContent = '🔔';
-    document.querySelector('.hero .caption').innerHTML = '<b>COMING SOON</b> The first episode is almost here. Subscribe on YouTube so you don\'t miss it.';
+  const $ = (id) => document.getElementById(id);
+  $('yt-link').href = CHANNEL;
+  $('year').textContent = new Date().getFullYear();
+
+  // everything that depends on which episodes are out; runs again when the next one goes live
+  function render() {
+    const eps = Schedule.live(), latest = eps[0];
+    // hero: the latest episode
+    $('feature-img').src = latest ? latest.image : 'img/coming-soon.jpg';
+    $('feature-img').alt = latest ? latest.title : 'The Wonder Room';
+    $('feature-link').href = latest ? 'https://www.youtube.com/watch?v=' + latest.youtube : CHANNEL;
+    document.querySelector('.feature .play').textContent = latest ? '▶' : '🔔';
+    const b = document.createElement('b'); b.textContent = latest ? 'LATEST EPISODE' : 'COMING SOON';
+    $('feature-caption').replaceChildren(b, latest ? latest.title + ' · ' + Schedule.date(latest) : 'The first episode is almost here. Subscribe on YouTube so you don\'t miss it.');
+    // the grid
+    $('episode-grid').replaceChildren(...eps.map((e) => {
+      const a = document.createElement('a');
+      a.className = 'card'; a.href = 'episodes/' + e.slug + '.html';
+      a.innerHTML = '<img loading="lazy" alt=""><div class="body"><span class="num"></span><h3></h3><p></p></div>';
+      a.querySelector('img').src = e.image;
+      a.querySelector('.num').textContent = Schedule.date(e).toUpperCase();
+      a.querySelector('h3').textContent = e.title;
+      a.querySelector('p').textContent = e.blurb;
+      return a;
+    }));
+    if (!eps.length) {
+      const soon = document.createElement('div');
+      soon.className = 'soon'; soon.textContent = 'Episodes appear here as they come out.';
+      $('episode-grid').appendChild(soon);
+    }
+    // the form's episode list (keeps the visitor's choice; pre-selects ?ep=slug the first time)
+    const sel = $('episode-select'), want = new URLSearchParams(location.search).get('ep'), picked = sel.value || (eps.find((e) => e.slug === want) || {}).title;
+    sel.replaceChildren(...eps.map((e) => new Option(e.title, e.title)), new Option('Other / not sure', 'other'));
+    if (picked) sel.value = picked;
+    tick();
   }
-  // the grid
-  const grid = document.getElementById('episode-grid');
-  for (const e of eps) {
-    const a = document.createElement('a');
-    a.className = 'card'; a.href = 'episodes/' + e.slug + '.html';
-    a.innerHTML = '<img loading="lazy" alt=""><div class="body"><span class="num"></span><h3></h3><p></p></div>';
-    a.querySelector('img').src = e.image;
-    a.querySelector('.num').textContent = fmtDate(e.released).toUpperCase();
-    a.querySelector('h3').textContent = e.title;
-    a.querySelector('p').textContent = e.blurb;
-    grid.appendChild(a);
+
+  // when the next episode comes out (its title stays a surprise)
+  function tick() {
+    const e = Schedule.next();
+    $('next').hidden = !e;
+    if (!e) return;
+    const here = Schedule.whenHere(e);
+    $('next-in').textContent = 'in ' + Schedule.countdown(e);
+    $('next-when').textContent = Schedule.whenET(e) + (here ? ' (' + here + ' your time)' : '');
   }
-  if (!eps.length) {
-    const soon = document.createElement('div');
-    soon.className = 'soon'; soon.textContent = 'Episodes appear here as they come out.';
-    grid.appendChild(soon);
-  }
-  // the form's episode list (pre-selects ?ep=slug)
-  const sel = document.getElementById('episode-select');
-  const want = new URLSearchParams(location.search).get('ep');
-  for (const e of eps) { const o = new Option(e.title, e.title); if (e.slug === want) o.selected = true; sel.add(o); }
-  sel.add(new Option('Other / not sure', 'other'));
+
+  render();
+  Schedule.onRelease(render);
+  setInterval(tick, 30000);
 </script>
 </body>
 </html>
