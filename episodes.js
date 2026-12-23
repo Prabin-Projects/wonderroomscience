@@ -616,16 +616,16 @@ window.EPISODES = [
         "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
       ],
       [
-        "Sten Odenwald, NASA: \"What would happen if the Earth stopped rotating?\" (Ask the Space Scientist).",
-        "https://web.archive.org/web/20230314234014/https://image.gsfc.nasa.gov/poetry/ask/a10840.html"
+        "Scharping, N. (2021). What would happen if Earth stopped spinning? Astronomy.",
+        "https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/"
       ],
       [
         "IERS Conventions (2010): Earth's equatorial and polar radii (the ~21 km equatorial bulge).",
         "https://web.archive.org/web/20260713024842/https://www.iers.org/IERS/EN/Publications/TechnicalNotes/tn36.html"
       ],
       [
-        "Fraczek, W. (2008). Why bother to model the ocean flow if Earth stopped spinning? Esri ArcUser.",
-        "https://www.esri.com/news/arcuser/0610/nospin.html"
+        "Fraczek, W. (2010). If the Earth Stood Still. Esri ArcUser, Summer 2010.",
+        "https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning"
       ],
       [
         "NOAA National Geodetic Survey: gravity and the shape of the Earth (effective gravity at the equator vs. the poles).",
